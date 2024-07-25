@@ -1,6 +1,6 @@
 # Welcome to the DiGo Certify Wiki!
 
-> DiGo Certify is a cross-platform application that allows you to create, manage, and share digital certificates.
+> DiGo Certify is a cross-platform application that allows you to create, manage, and validate academic certificates.
 
 ## Introduction ✨
 
