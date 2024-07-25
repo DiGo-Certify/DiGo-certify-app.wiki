@@ -2,7 +2,7 @@
 
 In this section we will present the proposed model of DiGo Certify that will be implemented in the application in the vision of a student or alumni. The model consists in the three main operations of the application: **Certificate Issuance**, **Certificate Request**, and **Certificate Validation**.
 
-## Student Registration and Certificate Requesting
+## Certificate Request
 
 The process begins with the student or alumni initiating a request for their certificate after his registration. The institution entity then verifies the request and sends the certificate to the DiGo Certify application. The application submits the certificate to the blockchain for validation and secure storage. Once the certificate is stored on the blockchain, the student or alumni can access it through the app and share it with third parties for verification.
 
