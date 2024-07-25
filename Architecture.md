@@ -13,3 +13,5 @@ The mobile application layer consists of the DiGo Certify application, which is 
 The fully distributed layer is implemented using the Ethereum blockchain. It consists of smart contracts written in Solidity, which handle the storage and validation of academic certificates. This layer leverages the security and immutability of the blockchain to ensure the integrity of the certificates. The interaction between the mobile application and the blockchain is facilitated by a provider, such as Hardhat, which helps in deploying and managing the smart contracts.
 
 By combining these two layers, DiGo Certify provides a secure and reliable platform for issuing, managing, and verifying digital certificates. The architecture is designed to be modular and extensible, allowing for future enhancements and integrations with other systems.
+
+For a more comprehensive understanding of the architecture, please refer to the Architecture chapter in the [project report](https://github.com/DiGo-Certify/DiGo-certify-app/blob/main/docs/final-report/report.pdf).
